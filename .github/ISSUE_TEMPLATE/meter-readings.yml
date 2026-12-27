@@ -1,0 +1,23 @@
+name: Meter readings
+description: You measured the GPU plug of a Z840 or Z820 supply
+title: "Meter readings: "
+body:
+  - type: input
+    id: part
+    attributes:
+      label: Part number on the label
+      placeholder: HP 719799-004, Delta DPS-1125AB-1 A
+    validations:
+      required: true
+  - type: textarea
+    id: readings
+    attributes:
+      label: What you measured
+      description: Which row is 12 V, which row is ground, and which holes you checked. Say how you measured it, with the power on or with the supply out of the machine.
+    validations:
+      required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: The label and the plug, if you have them. Cover the serial number first.
