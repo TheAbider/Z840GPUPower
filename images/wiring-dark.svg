@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="590" viewBox="0 0 720 590" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>The wiring from the supply to the graphics cards. The supply has four outputs, 12.2V-G1 to 12.2V-G4, with 18 A each. Each one feeds three +12 V pins and three ground pins of the white 24-pin plug C2, and from there pins 1, 2, 3 (+12 V) and 4, 5, 6 (ground) of a 6-pin GPU plug. HP's cable has G1, G2, and G3. G4 is the lead added by hand.</title>
+<rect x="0.5" y="44" width="200" height="495" rx="10" fill="#010409" stroke="#3d444d"/>
+<rect x="532" y="424" width="188" height="113" rx="8" fill="#2b1d12"/>
+<rect x="330" y="44" width="34" height="495" rx="6" fill="#151b23" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M150 60V94" stroke="#d29922" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M150 60H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 60H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 77H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 77H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 94H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 94H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 111V145" stroke="#b7bdc8" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M150 111H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 111H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 128H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 128H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 145H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 145H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 128h-16" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M134 120v16" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M129.5 123v10" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M125 126v4" stroke="#b7bdc8" stroke-width="2.5"/>
+<rect x="540" y="49" width="28" height="107" rx="5" fill="#0d1117" stroke="#4493f8" stroke-width="2"/>
+<path d="M150 186V220" stroke="#d29922" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M150 186H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 186H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 203H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 203H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 220H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 220H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 237V271" stroke="#b7bdc8" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M150 237H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 237H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 254H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 254H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 271H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 271H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 254h-16" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M134 246v16" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M129.5 249v10" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M125 252v4" stroke="#b7bdc8" stroke-width="2.5"/>
+<rect x="540" y="175" width="28" height="107" rx="5" fill="#0d1117" stroke="#4493f8" stroke-width="2"/>
+<path d="M150 312V346" stroke="#d29922" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M150 312H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 312H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 329H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 329H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 346H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 346H540" stroke="#d29922" stroke-width="2.5"/>
+<path d="M150 363V397" stroke="#b7bdc8" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M150 363H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 363H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 380H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 380H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 397H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 397H540" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M150 380h-16" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M134 372v16" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M129.5 375v10" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M125 378v4" stroke="#b7bdc8" stroke-width="2.5"/>
+<rect x="540" y="301" width="28" height="107" rx="5" fill="#0d1117" stroke="#4493f8" stroke-width="2"/>
+<path d="M150 438V472" stroke="#d29922" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M150 438H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 438H540" stroke="#d29922" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M150 455H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 455H540" stroke="#d29922" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M150 472H330" stroke="#d29922" stroke-width="2.5"/>
+<path d="M364 472H540" stroke="#d29922" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M150 489V523" stroke="#b7bdc8" stroke-width="2.5" stroke-linecap="square"/>
+<path d="M150 489H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 489H540" stroke="#b7bdc8" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M150 506H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 506H540" stroke="#b7bdc8" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M150 523H330" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M364 523H540" stroke="#b7bdc8" stroke-width="2.5" stroke-dasharray="7 5"/>
+<path d="M150 506h-16" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M134 498v16" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M129.5 501v10" stroke="#b7bdc8" stroke-width="2.5"/>
+<path d="M125 504v4" stroke="#b7bdc8" stroke-width="2.5"/>
+<rect x="540" y="427" width="28" height="107" rx="5" fill="#0d1117" stroke="#f0883e" stroke-width="2"/>
+<text x="100" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Supply</text>
+<text x="347" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">Plug C2, 24 pins</text>
+<text x="584" y="30" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">6-pin GPU plugs</text>
+<text x="16" y="67" font-size="15" font-weight="600" fill="#4493f8">12.2V-G1</text>
+<text x="16" y="85" font-size="13" fill="#9198a1">18 A</text>
+<text x="16" y="133" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="55" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="64.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">1</text>
+<text x="582" y="64.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="72" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="81.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">2</text>
+<text x="582" y="81.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="89" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="98.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">3</text>
+<text x="582" y="98.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="106" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="115.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<text x="582" y="115.5" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="123" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="132.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<text x="582" y="132.5" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="140" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="149.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<text x="582" y="149.5" font-size="13" fill="#9198a1">ground</text>
+<text x="640" y="107.5" font-size="17" font-weight="600" fill="#4493f8">G1</text>
+<text x="16" y="193" font-size="15" font-weight="600" fill="#4493f8">12.2V-G2</text>
+<text x="16" y="211" font-size="13" fill="#9198a1">18 A</text>
+<text x="16" y="259" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="181" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="190.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">1</text>
+<text x="582" y="190.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="198" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="207.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">2</text>
+<text x="582" y="207.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="215" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="224.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">3</text>
+<text x="582" y="224.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="232" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="241.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<text x="582" y="241.5" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="249" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="258.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<text x="582" y="258.5" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="266" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="275.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<text x="582" y="275.5" font-size="13" fill="#9198a1">ground</text>
+<text x="640" y="233.5" font-size="17" font-weight="600" fill="#4493f8">G2</text>
+<text x="16" y="319" font-size="15" font-weight="600" fill="#4493f8">12.2V-G3</text>
+<text x="16" y="337" font-size="13" fill="#9198a1">18 A</text>
+<text x="16" y="385" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="307" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="316.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">1</text>
+<text x="582" y="316.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="324" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="333.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">2</text>
+<text x="582" y="333.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="341" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="350.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">3</text>
+<text x="582" y="350.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="358" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="367.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<text x="582" y="367.5" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="375" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="384.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<text x="582" y="384.5" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="392" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="401.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<text x="582" y="401.5" font-size="13" fill="#9198a1">ground</text>
+<text x="640" y="359.5" font-size="17" font-weight="600" fill="#4493f8">G3</text>
+<text x="16" y="445" font-size="15" font-weight="600" fill="#f0883e">12.2V-G4</text>
+<text x="16" y="463" font-size="13" fill="#9198a1">18 A</text>
+<text x="16" y="511" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="433" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="442.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">1</text>
+<text x="582" y="442.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="450" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="459.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">2</text>
+<text x="582" y="459.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="467" width="10" height="10" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="554" y="476.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">3</text>
+<text x="582" y="476.5" font-size="13" fill="#f0f6fc">+12 V</text>
+<rect x="342" y="484" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="493.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<text x="582" y="493.5" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="501" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="510.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<text x="582" y="510.5" font-size="13" fill="#9198a1">ground</text>
+<rect x="342" y="518" width="10" height="10" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="554" y="527.7" font-size="13" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<text x="582" y="527.5" font-size="13" fill="#9198a1">ground</text>
+<text x="640" y="480.5" font-size="17" font-weight="600" fill="#f0883e">G4</text>
+<text x="640" y="499.5" font-size="13" font-weight="600" fill="#f0883e">added</text>
+<text x="0" y="565" font-size="13" fill="#9198a1">Solid: HP's cable. Dashed: the fourth lead, added by hand.</text>
+<text x="0" y="583" font-size="13" fill="#9198a1">It doesn't show the inside of the supply.</text>
+</svg>

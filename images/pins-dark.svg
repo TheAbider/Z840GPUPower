@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="446" viewBox="0 0 720 446" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>Which hole goes where. The ground row of the white 24-pin plug goes to pins 4, 5, 6 of the 6-pin plugs, the side with the clip. The +12 V row goes to pins 1, 2, 3. The last three of both rows are the ones HP leaves empty: they make G4. Never swap the two rows.</title>
+<rect x="76" y="30" width="542" height="102" rx="6" fill="#151b23" stroke="#7d8590" stroke-width="1.5"/>
+<path d="M86 142v7H212v-7" fill="none" stroke="#4493f8" stroke-width="2"/>
+<path d="M218 142v7H344v-7" fill="none" stroke="#4493f8" stroke-width="2"/>
+<path d="M350 142v7H476v-7" fill="none" stroke="#4493f8" stroke-width="2"/>
+<path d="M482 142v7H608v-7" fill="none" stroke="#f0883e" stroke-width="2"/>
+<rect x="48.4" y="254" width="63.2" height="12" rx="3" fill="#7d8590"/>
+<rect x="1" y="262" width="158" height="108" rx="6" fill="#151b23" stroke="#7d8590" stroke-width="1.5"/>
+<text x="0" y="16" font-size="15" font-weight="600" fill="#f0f6fc">White 24-pin plug</text>
+<rect x="86.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="105" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<rect x="86.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="105" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">1</text>
+<rect x="130.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="149" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<rect x="130.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="149" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">2</text>
+<rect x="174.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="193" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<rect x="174.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="193" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">3</text>
+<rect x="218.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="237" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<rect x="218.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="237" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">1</text>
+<rect x="262.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="281" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<rect x="262.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="281" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">2</text>
+<rect x="306.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="325" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<rect x="306.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="325" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">3</text>
+<rect x="350.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="369" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<rect x="350.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="369" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">1</text>
+<rect x="394.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="413" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<rect x="394.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="413" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">2</text>
+<rect x="438.5" y="40.5" width="37" height="37" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="457" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<rect x="438.5" y="84.5" width="37" height="37" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="457" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">3</text>
+<rect x="483.5" y="41.5" width="35" height="35" rx="2" fill="#30363d" stroke="#f0883e" stroke-width="3"/>
+<text x="501" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<rect x="483.5" y="85.5" width="35" height="35" rx="2" fill="#e3b341" stroke="#f0883e" stroke-width="3"/>
+<text x="501" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">1</text>
+<rect x="527.5" y="41.5" width="35" height="35" rx="2" fill="#30363d" stroke="#f0883e" stroke-width="3"/>
+<text x="545" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<rect x="527.5" y="85.5" width="35" height="35" rx="2" fill="#e3b341" stroke="#f0883e" stroke-width="3"/>
+<text x="545" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">2</text>
+<rect x="571.5" y="41.5" width="35" height="35" rx="2" fill="#30363d" stroke="#f0883e" stroke-width="3"/>
+<text x="589" y="64.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<rect x="571.5" y="85.5" width="35" height="35" rx="2" fill="#e3b341" stroke="#f0883e" stroke-width="3"/>
+<text x="589" y="108.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">3</text>
+<text x="69" y="64" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">ground</text>
+<text x="69" y="108" font-size="13" font-weight="600" text-anchor="end" fill="#f0f6fc">+12 V</text>
+<text x="149" y="167" font-size="15" font-weight="600" text-anchor="middle" fill="#4493f8">G1</text>
+<text x="281" y="167" font-size="15" font-weight="600" text-anchor="middle" fill="#4493f8">G2</text>
+<text x="413" y="167" font-size="15" font-weight="600" text-anchor="middle" fill="#4493f8">G3</text>
+<text x="545" y="167" font-size="15" font-weight="600" text-anchor="middle" fill="#f0883e">G4: empty</text>
+<text x="0" y="196" font-size="13" fill="#9198a1">The numbers are the pins of the 6-pin plug each hole goes to.</text>
+<text x="0" y="238" font-size="15" font-weight="600" fill="#f0f6fc">6-pin GPU plug</text>
+<rect x="8.5" y="269.5" width="43" height="43" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="30" y="296.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">4</text>
+<rect x="8.5" y="319.5" width="43" height="43" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="30" y="346.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">1</text>
+<rect x="58.5" y="269.5" width="43" height="43" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="80" y="296.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">5</text>
+<rect x="58.5" y="319.5" width="43" height="43" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="80" y="346.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">2</text>
+<rect x="108.5" y="269.5" width="43" height="43" rx="2" fill="#30363d" stroke="#9198a1" stroke-width="1"/>
+<text x="130" y="296.4" font-size="15" font-weight="600" text-anchor="middle" fill="#f0f6fc">6</text>
+<rect x="108.5" y="319.5" width="43" height="43" rx="2" fill="#e3b341" stroke="#e3b341" stroke-width="1"/>
+<text x="130" y="346.4" font-size="15" font-weight="600" text-anchor="middle" fill="#0d1117">3</text>
+<text x="117.6" y="257" font-size="13" fill="#9198a1">clip</text>
+<text x="194" y="276" font-size="15" font-weight="600" fill="#f0f6fc">Ground row: pins 4, 5, 6</text>
+<text x="194" y="296" font-size="13" fill="#9198a1">That's the side with the clip.</text>
+<text x="194" y="326" font-size="15" font-weight="600" fill="#f0f6fc">+12 V row: pins 1, 2, 3</text>
+<text x="194" y="346" font-size="13" fill="#9198a1">The order within a row doesn't matter.</text>
+<text x="0" y="396" font-size="15" font-weight="600" fill="#f0883e">Never swap the two rows.</text>
+<text x="0" y="421" font-size="13" fill="#9198a1">Your plug may sit the other way up or the other way round. Find</text>
+<text x="0" y="439" font-size="13" fill="#9198a1">the rows with a meter, from the clip side of one of HP's own leads.</text>
+</svg>

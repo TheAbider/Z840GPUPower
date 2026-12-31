@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="358" height="397" viewBox="0 0 358 397" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" role="img"><title>The GPU plug of the Z820's supply has 18 pins and three outputs. The Z840's has 24 pins and four outputs.</title>
+<rect x="1" y="32" width="242.5" height="60.5" rx="6" fill="#f6f8fa" stroke="#818b98" stroke-width="1.5"/>
+<path d="M7 102.5v7H81.5v-7" fill="none" stroke="#0969da" stroke-width="2"/>
+<path d="M85 102.5v7H159.5v-7" fill="none" stroke="#0969da" stroke-width="2"/>
+<path d="M163 102.5v7H237.5v-7" fill="none" stroke="#0969da" stroke-width="2"/>
+<rect x="1" y="218.5" width="320.5" height="60.5" rx="6" fill="#f6f8fa" stroke="#818b98" stroke-width="1.5"/>
+<path d="M7 289v7H81.5v-7" fill="none" stroke="#0969da" stroke-width="2"/>
+<path d="M85 289v7H159.5v-7" fill="none" stroke="#0969da" stroke-width="2"/>
+<path d="M163 289v7H237.5v-7" fill="none" stroke="#0969da" stroke-width="2"/>
+<path d="M241 289v7H315.5v-7" fill="none" stroke="#bc4c00" stroke-width="2"/>
+<text x="0" y="18" font-size="19" font-weight="600" fill="#1f2328">Z820</text>
+<text x="56" y="17" font-size="13" fill="#59636e">Delta DPS-1125AB A, HP 623196-002</text>
+<rect x="7" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="7" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="33" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="33" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="59" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="59" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="85" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="85" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="111" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="111" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="137" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="137" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="163" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="163" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="189" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="189" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="215" y="38" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="215" y="64" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<text x="44.25" y="127.5" font-size="13" font-weight="600" text-anchor="middle" fill="#0969da">G1</text>
+<text x="122.25" y="127.5" font-size="13" font-weight="600" text-anchor="middle" fill="#0969da">G2</text>
+<text x="200.25" y="127.5" font-size="13" font-weight="600" text-anchor="middle" fill="#0969da">G3</text>
+<text x="0" y="152.5" font-size="15" font-weight="600" fill="#1f2328">18 pins</text>
+<text x="57.9155" y="152.5" font-size="13" fill="#59636e">3 outputs of 6 pins, 18 A each</text>
+<text x="0" y="204.5" font-size="19" font-weight="600" fill="#1f2328">Z840</text>
+<text x="56" y="203.5" font-size="13" fill="#59636e">HP 719799-003 and 719799-004</text>
+<rect x="7" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="7" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="33" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="33" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="59" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="59" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="85" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="85" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="111" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="111" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="137" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="137" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="163" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="163" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="189" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="189" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="215" y="224.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="215" y="250.5" width="22.5" height="22.5" rx="2" fill="#0969da"/>
+<rect x="241" y="224.5" width="22.5" height="22.5" rx="2" fill="#bc4c00"/>
+<rect x="241" y="250.5" width="22.5" height="22.5" rx="2" fill="#bc4c00"/>
+<rect x="267" y="224.5" width="22.5" height="22.5" rx="2" fill="#bc4c00"/>
+<rect x="267" y="250.5" width="22.5" height="22.5" rx="2" fill="#bc4c00"/>
+<rect x="293" y="224.5" width="22.5" height="22.5" rx="2" fill="#bc4c00"/>
+<rect x="293" y="250.5" width="22.5" height="22.5" rx="2" fill="#bc4c00"/>
+<text x="44.25" y="314" font-size="13" font-weight="600" text-anchor="middle" fill="#0969da">G1</text>
+<text x="122.25" y="314" font-size="13" font-weight="600" text-anchor="middle" fill="#0969da">G2</text>
+<text x="200.25" y="314" font-size="13" font-weight="600" text-anchor="middle" fill="#0969da">G3</text>
+<text x="278.25" y="314" font-size="13" font-weight="600" text-anchor="middle" fill="#bc4c00">G4</text>
+<text x="0" y="339" font-size="15" font-weight="600" fill="#bc4c00">24 pins</text>
+<text x="60.7243" y="339" font-size="13" fill="#59636e">4 outputs of 6 pins, 18 A each</text>
+<text x="0" y="373" font-size="13" fill="#59636e">Drawn from the labels and photos. It</text>
+<text x="0" y="391" font-size="13" fill="#59636e">shows how many pins, not their order.</text>
+</svg>

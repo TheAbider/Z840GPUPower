@@ -4,7 +4,12 @@ HP's 1125 W supply for the Z840 has four GPU outputs, but HP's cable only uses t
 
 I did this to my Z840 years ago and it still works. When I asked for a schematic in 2020 nobody had one, so here's the wiring.
 
-![Wiring diagram. Four GPU outputs run through the white 24-pin plug to four 6-pin GPU plugs. HP's cable covers the first three, the fourth is added by hand.](images/gpu-wiring-schematic.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/wiring-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/wiring-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/wiring-dark.svg">
+  <img alt="The wiring from the supply to the graphics cards. The supply has four outputs, 12.2V-G1 to 12.2V-G4, with 18 A each. Each one feeds three +12 V pins and three ground pins of the white 24-pin plug C2, and from there pins 1, 2, 3 (+12 V) and 4, 5, 6 (ground) of a 6-pin GPU plug. HP's cable has G1, G2, and G3. G4 is the lead added by hand." src="images/wiring.svg">
+</picture>
 
 ## Pinout
 
@@ -13,7 +18,12 @@ I did this to my Z840 years ago and it still works. When I asked for a schematic
 | Three empty holes in the 12 V row | Pins 1, 2, 3 | +12 V from output G4 |
 | Three empty holes in the ground row | Pins 4, 5, 6 (the clip side) | Ground |
 
-![Pin map. The ground row of the 24-pin plug goes to pins 4, 5 and 6 of the 6-pin plug, the side with the clip. The 12 V row goes to pins 1, 2 and 3.](images/fourth-lead-pin-map.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/pins-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/pins-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/pins-dark.svg">
+  <img alt="Which hole goes where. The ground row of the white 24-pin plug goes to pins 4, 5, 6 of the 6-pin plugs, the side with the clip. The +12 V row goes to pins 1, 2, 3. The last three of both rows are the ones HP leaves empty: they make G4. Never swap the two rows." src="images/pins.svg">
+</picture>
 
 - Don't swap the rows. That puts 12 V on the card's ground.
 - This is the middle white plug, the one HP's 6-pin leads come out of. The other two look the same but [carry other things](#the-other-two-plugs).
@@ -22,7 +32,12 @@ I did this to my Z840 years ago and it still works. When I asked for a schematic
 
 ## Adding the lead
 
-![HP's cable fills 18 of the 24 holes. The six empty ones sit together at one end of the plug and make the fourth lead.](images/gpu-cable-fourth-lead.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/cable-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/cable-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/cable-dark.svg">
+  <img alt="HP's cable fills 18 of the 24 holes, six wires each for G1, G2, and G3. The six empty ones sit together at one end of the plug and make the fourth lead." src="images/cable.svg">
+</picture>
 
 You need a meter, a 6-pin GPU plug, crimp contacts that fit both plugs, a crimp tool, and wire at least as thick as HP's.
 
@@ -63,7 +78,12 @@ For those, the [2016 meter readings](https://web.archive.org/web/20210123081455/
 
 Only the Z840's supply has the fourth output. The two can't be swapped either: standby is 5 V on the Z840 and 11 V on the Z820.
 
-![The Z820's GPU plug has 18 pins and three outputs. The Z840's has 24 pins and four outputs.](images/z840-vs-z820-gpu-plug.png)
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/supplies-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="images/supplies-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="images/supplies-dark.svg">
+  <img alt="The GPU plug of the Z820's supply has 18 pins and three outputs. The Z840's has 24 pins and four outputs." src="images/supplies.svg">
+</picture>
 
 ## Sources
 
@@ -82,4 +102,4 @@ I couldn't find a schematic from HP for the inside of the supply, so the drawing
 
 I asked about this [on HP's forum](https://h30434.www3.hp.com/t5/Business-PCs-Workstations-and-Point-of-Sale-Systems/Z840-1125w-4x-6-pin/td-p/7886859) in December 2020. I was told it would overload the rails, that there are only two GPU rails, and that the extra one is "redundant (not-connected)". I did it anyway, and in 2026 I [posted the answer](https://h30434.www3.hp.com/t5/Business-PCs-Workstations-and-Point-of-Sale-Systems/Z840-1125W-4x-6-pin-six-years-later-I-was-right-and-it-works/m-p/9760988).
 
-MIT license. Use the pictures wherever you like.
+MIT license. Use the pictures wherever you like. As PNG files: [the wiring](images/gpu-wiring-schematic.png), [the pins](images/fourth-lead-pin-map.png), [HP's cable](images/gpu-cable-fourth-lead.png), and [both supplies](images/z840-vs-z820-gpu-plug.png).
